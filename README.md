@@ -86,6 +86,8 @@ Después abre `http://localhost:8000` en el navegador.
 | `Espacio` | Hard drop (caída instantánea)     |
 | `P`       | Pausar / reanudar                 |
 
+Además, el switch **Modo claro** bajo el título alterna entre tema oscuro (por defecto) y claro; la elección se guarda en `localStorage`.
+
 ---
 
 ## Cómo funciona
