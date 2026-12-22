@@ -304,10 +304,13 @@ document.addEventListener('keydown', e => {
 restartBtn.addEventListener('click', init);
 
 const themeToggle = document.getElementById('theme-toggle');
+const themeLabel = document.getElementById('theme-label');
 
 function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
   themeToggle.setAttribute('aria-checked', String(theme === 'light'));
+  // El texto visible es también el nombre accesible (sin aria-label fijo)
+  themeLabel.textContent = theme === 'light' ? 'Modo claro' : 'Modo oscuro';
   const styles = getComputedStyle(document.documentElement);
   themeColors.grid = styles.getPropertyValue('--grid').trim();
   themeColors.highlight = styles.getPropertyValue('--block-highlight').trim();
